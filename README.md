@@ -303,6 +303,6 @@ KryptAI was built as a practical full-stack AI project to explore:
 
 ## 👨‍💻 Author
 
-**Naman**
+**Shaurya Kang**
 
 Built as a full-stack AI project for learning, experimentation, and portfolio development.
